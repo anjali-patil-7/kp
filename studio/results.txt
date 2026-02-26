@@ -1,0 +1,14 @@
+
+> nextn@0.1.0 typecheck
+> tsc --noEmit
+
+src/components/dashboard/deal-pipeline-overview.tsx(50,15): error TS2322: Type '{ formatter: (value: ValueType) => string; cursorClassName: string; }' is not assignable to type 'IntrinsicAttributes & Omit<Props<ValueType, NameType> & { accessibilityLayer?: boolean | undefined; active?: boolean | undefined; ... 18 more ...; wrapperStyle?: CSSProperties | undefined; } & ClassAttributes<...> & HTMLAttributes<...> & { ...; }, "ref"> & RefAttributes<...>'.
+  Property 'cursorClassName' does not exist on type 'IntrinsicAttributes & Omit<Props<ValueType, NameType> & { accessibilityLayer?: boolean | undefined; active?: boolean | undefined; ... 18 more ...; wrapperStyle?: CSSProperties | undefined; } & ClassAttributes<...> & HTMLAttributes<...> & { ...; }, "ref"> & RefAttributes<...>'.
+src/components/leads/assign-lead-sheet.tsx(55,17): error TS2353: Object literal may only specify known properties, and 'owner_id' does not exist in type 'Partial<Lead>'.
+src/components/settings/settings-nav.tsx(44,34): error TS2339: Property 'disabled' does not exist on type '{ id: string; label: string; icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>; roles: string[]; type?: undefined; } | { ...; }'.
+  Property 'disabled' does not exist on type '{ id: string; label: string; icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>; roles: string[]; type?: undefined; }'.
+src/components/settings/settings-nav.tsx(45,28): error TS2339: Property 'disabled' does not exist on type '{ id: string; label: string; icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>; roles: string[]; type?: undefined; } | { ...; }'.
+  Property 'disabled' does not exist on type '{ id: string; label: string; icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>; roles: string[]; type?: undefined; }'.
+src/components/settings/settings-nav.tsx(51,20): error TS2339: Property 'disabled' does not exist on type '{ id: string; label: string; icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>; roles: string[]; type?: undefined; } | { ...; }'.
+  Property 'disabled' does not exist on type '{ id: string; label: string; icon: ForwardRefExoticComponent<Omit<LucideProps, "ref"> & RefAttributes<SVGSVGElement>>; roles: string[]; type?: undefined; }'.
+src/components/settings/workspace-settings.tsx(9,23): error TS2307: Cannot find module 'sonner' or its corresponding type declarations.
